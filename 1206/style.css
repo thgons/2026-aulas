@@ -46,3 +46,10 @@ h2{
 .paragra{
     font-size: 6,7px;
 }
+
+#br{
+    width: 167px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
