@@ -1,0 +1,48 @@
+.titulo-brasil span {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.titulo-brasil span:nth-child(1),
+.titulo-brasil span:nth-child(4) {
+  color: #009c3b; 
+}
+
+.titulo-brasil span:nth-child(2),
+.titulo-brasil span:nth-child(5) {
+  color: #ffdf00; 
+}
+
+.titulo-brasil span:nth-child(3),
+.titulo-brasil span:nth-child(6) {
+  color: #002776; 
+}
+.titulo-brasil, .titulo-degrade-brasil {
+  text-align: center;
+  width: 100%; 
+}
+
+#primeiro-para{
+    color: #009c3b;
+    font-size: 6,7px;
+}
+#segundo-para{
+    color: #ffdf00;
+    font-size: 6,7px;
+}
+#terceiro-para{
+    color: #ffdf00;
+    font-size: 6,7px;
+}
+#quarto-para{
+    color: #009c3b;
+    font-size: 6,7px;
+}
+h2{
+    color: #002776;
+    font-size: 6,7px;
+}
+
+.paragra{
+    font-size: 6,7px;
+}
